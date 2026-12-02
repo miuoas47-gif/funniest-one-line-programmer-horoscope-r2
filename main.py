@@ -7,7 +7,7 @@ Deterministic: no randomness, no time, no network, no file reads.
 
 LINE = (
     "Aries: your code will compile on the first try today \u2014 "
-    "which is exactly how you'll know something is deeply, silently wrong."
+    "which is how you'll know the bug is already in production."
 )
 
 
